@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vistal — Staff Applications</title>
+  <style>
+    :root {
+      --bg-deep: #0b1324;
+      --navy: #172F59;
+      --royal: #527BB8;
+      --ice: #BBD2F2;
+      --frost: #EAF1FC;
+      --glass-bg: rgba(23, 47, 89, 0.35);
+      --glass-border: rgba(187, 210, 242, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 20% 20%, #1d3b70 0%, var(--bg-deep) 65%);
+      color: var(--frost);
+      padding: 24px;
+    }
+
+    .glass-container {
+      width: 100%;
+      max-width: 520px;
+      background: var(--glass-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .header h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--frost);
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      font-size: 0.95rem;
+      color: var(--ice);
+      opacity: 0.85;
+    }
+
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .app-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      background: rgba(82, 123, 184, 0.16);
+      border: 1px solid rgba(187, 210, 242, 0.18);
+      border-radius: 16px;
+      padding: 18px 20px;
+      color: var(--frost);
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .app-link:hover {
+      transform: translateY(-2px);
+      background: rgba(82, 123, 184, 0.28);
+      border-color: var(--ice);
+    }
+
+    .app-info h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .app-info span {
+      font-size: 0.85rem;
+      color: var(--ice);
+      opacity: 0.8;
+    }
+
+    .arrow {
+      font-size: 1.2rem;
+      color: var(--ice);
+      transition: transform 0.2s ease;
+    }
+
+    .app-link:hover .arrow {
+      transform: translateX(4px);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.8rem;
+      color: var(--ice);
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="glass-container">
+    <div class="header">
+      <h1>Vistal Staff Portal</h1>
+      <p>Select an open position below to apply</p>
+    </div>
+
+    <div class="links-list">
+     <!-- Moderator Application -->
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdHYl1xpcogMiins82eld35mJMccYAOB-RT3t59QbIa3LS-rA/viewform" target="_blank" rel="noopener noreferrer" class="app-link">
+        <div class="app-info">
+          <h2>Moderator Application</h2>
+          <span>Community safety &amp; chat moderation</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <!-- Developer / Studio Application -->
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfV8lVH1iYD18QRWLnap7R4TwNgRJE3nlMgfK1f9KpVRHoVyw/viewform" target="_blank" rel="noopener noreferrer" class="app-link">
+        <div class="app-info">
+          <h2>Developer Application</h2>
+          <span>HTML, Web designer &amp; platform tools</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <!-- Support / Helper Application -->
+      <a href="" target="_blank" rel="noopener noreferrer" class="app-link">
+        <div class="app-info">
+          <h2>Support Team Application</h2>
+          <span>User tickets &amp; community assistance</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <!-- Administrator Application -->
+      <a href="" target="_blank" rel="noopener noreferrer" class="app-link">
+        <div class="app-info">
+          <h2>Administrator Application</h2>
+          <span>Staff management &amp; operations</span>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </div>
+
+    <div class="footer">
+      &copy; 2026 Vistal. All rights reserved.
+    </div>
+  </main>
+
+</body>
+</html>
